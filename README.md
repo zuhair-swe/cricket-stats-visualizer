@@ -3,8 +3,6 @@
 A small Python project that uses **Pandas** and **Matplotlib** to
 analyze cricket player data and create charts.
 
-> Note: `players.csv` contains sample data for learning.
-
 ## What it does
 
 - Reads player data from `players.csv`
